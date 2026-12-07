@@ -1,0 +1,103 @@
+   /* Ajustes para DataTables con Tailwind */
+   .dataTables_wrapper {
+    width: 100%;
+}
+
+.dataTables_filter {
+    margin-bottom: 1rem;
+}
+
+.dataTables_length {
+    margin-bottom: 1rem;
+}
+
+/* Estilos para los botones de paginación */
+.paginate_button {
+    cursor: pointer;
+}
+
+.paginate_button.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Estilos para los botones de exportación */
+.dt-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Hover effects */
+tr:hover td {
+    background-color: rgba(243, 244, 246, 0.5);
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    .dt-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .dt-buttons button {
+        width: 100%;
+        margin-right: 0 !important;
+        margin-bottom: 0.5rem;
+    }
+    
+    .dataTables_filter input {
+        width: 100%;
+    }
+}
+
+
+/* Estilos adicionales para el modal */
+#usuarioModal {
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Animación para el modal */
+#usuarioModal.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Estilos para los botones de acción */
+.inline-flex.items-center.p-3 {
+    transition: all 0.2s ease;
+}
+
+.inline-flex.items-center.p-3:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Estilos para SweetAlert2 personalizado */
+.swal2-popup {
+    border-radius: 0.75rem !important;
+    padding: 1.5rem !important;
+}
+
+.swal2-title {
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+}
+
+.swal2-html-container {
+    font-size: 0.95rem !important;
+}
+
+.swal2-confirm {
+    background-color: #4f46e5 !important;
+    border-radius: 0.5rem !important;
+    padding: 0.5rem 1.5rem !important;
+    font-weight: 500 !important;
+}
+
+.swal2-cancel {
+    border-radius: 0.5rem !important;
+    padding: 0.5rem 1.5rem !important;
+    font-weight: 500 !important;
+}
